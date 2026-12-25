@@ -21,6 +21,7 @@ classifiers = [
 atrs-audit = "atrs_audit.cli:main"
 
 [project.optional-dependencies]
+ai = ["anthropic>=2.25,<3"]
 ml = [
   "joblib>=1.4,<2",
   "scikit-learn>=1.5,<1.6; python_version < '3.11'",

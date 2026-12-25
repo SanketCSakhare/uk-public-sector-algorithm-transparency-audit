@@ -58,6 +58,10 @@ The optional ML workflow predicts the publisher-supplied label **production vs n
 
 The selected model's repeated out-of-fold predictions achieved ROC-AUC **0.693**, average precision **0.793**, and balanced accuracy **0.620**. These results demonstrate modest signal, not deployment readiness. The 142-record sample is small, the uncertainty across folds is substantial, and the target is not an independent measure of quality. See the [predictive modelling methodology](docs/PREDICTIVE_MODELING.md) before interpreting the figures.
 
+## AI evidence review (in progress)
+
+A field with text in it does not always contain evidence. This part tests whether an AI model can tell a real performance result from a description or a target, measured against labels written by a person and against a simple rule. Every AI answer must include a quote, and code checks that the quote appears in the source. There are no results yet. See the [method and status](docs/EVIDENCE_REVIEW.md).
+
 ## Governance indicators
 
 The pipeline checks for substantive disclosure on:

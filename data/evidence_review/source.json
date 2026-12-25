@@ -1,0 +1,10 @@
+{
+  "source_url": "https://www.gov.uk/algorithmic-transparency-records",
+  "licence": "Open Government Licence v3.0",
+  "retrieved": "2026-12-25",
+  "records": 162,
+  "records_with_performance_text": 143,
+  "sample": 60,
+  "dev": 20,
+  "seed": 42
+}
